@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Portfolio</title>
+
+  <style>
+
+    * {
+
+      margin: 0;
+
+      padding: 0;
+
+      box-sizing: border-box;
+
+      font-family: Arial, sans-serif;
+
+    }
+
+    body {
+
+      background: #f9f9f9;
+
+      color: #333;
+
+      line-height: 1.6;
+
+    }
+
+    header {
+
+      background: #4CAF50;
+
+      color: white;
+
+      padding: 15px 20px;
+
+      text-align: center;
+
+    }
+
+    nav {
+
+      margin-top: 10px;
+
+    }
+
+    nav a {
+
+      color: white;
+
+      margin: 0 15px;
+
+      text-decoration: none;
+
+      font-weight: bold;
+
+    }
+
+    nav a:hover {
+
+      text-decoration: underline;
+
+    }
+
+    section {
+
+      padding: 40px 20px;
+
+      max-width: 900px;
+
+      margin: auto;
+
+    }
+
+    h2 {
+
+      margin-bottom: 20px;
+
+      color: #4CAF50;
+
+    }
+
+    .hobbies-list {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 15px;
+
+    }
+
+    .hobby {
+
+      background: #eafbea;
+
+      padding: 15px;
+
+      border-radius: 10px;
+
+      flex: 1 1 200px;
+
+      text-align: center;
+
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+    }
+
+    form {
+
+      display: flex;
+
+      flex-direction: column;
+
+      gap: 10px;
+
+    }
+
+    input, textarea, button {
+
+      padding: 10px;
+
+      border: 1px solid #ccc;
+
+      border-radius: 5px;
+
+    }
+
+    button {
+
+      background: #4CAF50;
+
+      color: white;
+
+      cursor: pointer;
+
+      border: none;
+
+    }
+
+    button:hover {
+
+      background: #45a049;
+
+    }
+
+    footer {
+
+      background: #333;
+
+      color: white;
+
+      text-align: center;
+
+      padding: 15px;
+
+      margin-top: 30px;
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>My Portfolio</h1>
+
+    <nav>
+
+      <a href="#about">About Me</a>
+
+      <a href="#hobbies">Hobbies</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+
+  <section id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+
+      Hi, I’m [Your Name], a passionate learner and aspiring developer. 
+
+      I love working on creative projects, exploring new technologies, 
+
+      and continuously improving my skills.
+
+    </p>
+
+  </section>
+
+  <section id="hobbies">
+
+    <h2>My Hobbies</h2>
+
+    <div class="hobbies-list">
+
+      <div class="hobby">🎨 Painting</div>
+
+      <div class="hobby">📚 Reading</div>
+
+      <div class="hobby">💻 Coding</div>
+
+      <div class="hobby">🎶 Music</div>
+
+      <div class="hobby">⚽ Football</div>
+
+    </div>
+
+  </section>
+
+  <section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+      <input type="text" id="name" placeholder="Your Name" required>
+
+      <input type="email" id="email" placeholder="Your Email" required>
+
+      <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+
+      <button type="submit">Send</button>
+
+    </form>
+
+    <p id="response" style="margin-top:10px; color:green;"></p>
+
+  </section>
+
+  <footer>
+
+    <p>&copy; 2025 My Portfolio. All Rights Reserved.</p>
+
+  </footer>
+
+  <script>
+
+    // Contact form functionality
+
+    document.getElementById("contactForm").addEventListener("submit", function(e){
+
+      e.preventDefault();
+
+      document.getElementById("response").innerText = "Thanks for reaching out! I’ll get back to you soon.";
+
+      this.reset();
+
+    });
+
+  </script>
+
+</body>
+
+</html>

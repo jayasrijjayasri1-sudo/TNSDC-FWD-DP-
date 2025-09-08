@@ -1,0 +1,177 @@
+/* Reset and base styles */
+
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: Arial, sans-serif;
+
+}
+
+body {
+
+  background: #f9f9f9;
+
+  color: #333;
+
+  line-height: 1.6;
+
+}
+
+/* Header */
+
+header {
+
+  background: #4CAF50;
+
+  color: white;
+
+  padding: 15px 20px;
+
+  text-align: center;
+
+}
+
+nav {
+
+  margin-top: 10px;
+
+}
+
+nav a {
+
+  color: white;
+
+  margin: 0 15px;
+
+  text-decoration: none;
+
+  font-weight: bold;
+
+  transition: 0.3s;
+
+}
+
+nav a:hover {
+
+  text-decoration: underline;
+
+}
+
+/* Sections */
+
+section {
+
+  padding: 40px 20px;
+
+  max-width: 900px;
+
+  margin: auto;
+
+}
+
+h2 {
+
+  margin-bottom: 20px;
+
+  color: #4CAF50;
+
+}
+
+/* Hobbies */
+
+.hobbies-list {
+
+  display: flex;
+
+  flex-wrap: wrap;
+
+  gap: 15px;
+
+}
+
+.hobby {
+
+  background: #eafbea;
+
+  padding: 15px;
+
+  border-radius: 10px;
+
+  flex: 1 1 200px;
+
+  text-align: center;
+
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+
+  transition: transform 0.2s;
+
+}
+
+.hobby:hover {
+
+  transform: scale(1.05);
+
+}
+
+/* Contact Form */
+
+form {
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+
+}
+
+input, textarea, button {
+
+  padding: 10px;
+
+  border: 1px solid #ccc;
+
+  border-radius: 5px;
+
+}
+
+button {
+
+  background: #4CAF50;
+
+  color: white;
+
+  cursor: pointer;
+
+  border: none;
+
+  transition: 0.3s;
+
+}
+
+button:hover {
+
+  background: #45a049;
+
+}
+
+/* Footer */
+
+footer {
+
+  background: #333;
+
+  color: white;
+
+  text-align: center;
+
+  padding: 15px;
+
+  margin-top: 30px;
+
+}
